@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="bg-black text-white leading-relaxed overflow-x-hidden">
+    <header>
+     <div class="fixed top-0 w-full flex justify-between items-center px-[5%] py-6 bg-black/95 z-[1000]">
+        <h1 class="text-2xl md:text-4xl font-extrabold text-green-500">Sandra Kumar</h1>
+            <nav class="hidden md:flex">
+                <a class="inline text-white no-underline p-[10px] font-medium hover:text-[#2ecc71] hover:-translate-y-[5px]" href="">About</a>
+                <a class="inline text-white no-underline p-[10px] font-medium hover:text-[#2ecc71] hover:-translate-y-[5px]" href="">Skill</a>
+                <a class="inline text-white no-underline p-[10px] font-medium hover:text-[#2ecc71] hover:-translate-y-[5px]" href="">Project</a>
+                <a class="inline text-white no-underline p-[10px] font-medium hover:text-[#2ecc71] hover:-translate-y-[5px]" href="">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <section class="min-h-screen flex flex-col md:flex-row items-center px-5 md:px-[5%] py-20 gap-10">
+        <div class="flex-1 pr-12">
+            <h1 class="text-3xl md:text-5xl font-bold text-green-400">Full-Stack Developer</h1>
+            <p class="text-[1.2rem] mt-8 mb-8 opacity-90 max-w-[600px]">I am a passionate Full-Stack Developer who loves building products that live on the web.</p>
+            <p class="mb-8 opacity-90 max-w-[600px] text-[1.2rem]">From crafting responsive user interfaces to designing robust backend systems,I enjoy working across the entire stack.I care deeply about performance, clean code, and great user experience and I am always excited to learn and try new tools</p>
+            <a class="inline py-[12px] px-[10px] no-underline bg-[#2ecc71] text-white rounded-[8px]" href="">Let's Connect</a>
+        </div>
+        
+        <div class="w-[180px] h-[180px] md:w-[250px] md:h-[250px] rounded-full border-4 border-[#2ecc71] overflow-hidden">
+             <img src="sandra.jpeg" alt="">
+        </div>
+    </section>
+
+    <section class="mb-[70px]">
+    <h2 class="px-5 mx-auto text-[24px] font-bold">Technical Expertise</h2>
+    <div class="flex gap-[30px] mx-auto px-5">
+        <div class="p-5 rounded-[10px] w-[500px] h-[200px] bg-white/10 border border-white/10 hover:-translate-y-[10px] transition-transform">
+            <i class="fa-solid fa-code text-[2.5rem] text-[#2ecc71] mb-4"></i>
+            <h3 class="text-[18.2px] font-bold">Frontend Developement</h3>
+            <p>HTML, CSS, Java</p>
+        </div>
+        <div class="p-5 rounded-[10px] w-[500px] h-[200px] bg-white/10 border border-white/10 hover:-translate-y-[10px] transition-transform">
+            <i class="fa-solid fa-server text-[2.5rem] text-[#2ecc71] mb-4"></i>
+            <h3 class="text-[18.2px] font-bold">Backend Developer</h3>
+            <p>Python, Node.js</p>
+        </div>
+        <div class="p-5 rounded-[10px] w-[500px] h-[200px] bg-white/10 border border-white/10 hover:-translate-y-[10px] transition-transform">
+            <i class="fa-solid fa-screwdriver-wrench text-[2.5rem] text-[#2ecc71] mb-4"></i>
+            <h3 class="text-[18.2px] font-bold">Tools & Technologies</h3>
+            <p>Git & GitHub, VS Code</p>
+        </div>
+    </div>
+</section>
+
+<section class="mt-[40px]">
+    <h2 class="px-5 mx-auto text-[24px] font-bold">Projects</h2>
+    <div class="flex flex-col lg:flex-row gap-6 px-5">
+        <div class="p-5 rounded-[10px] w-[700px] h-[200px] bg-white/10 border border-white/10 hover:-translate-y-[10px] transition-transform">
+            <i class="fa-solid fa-briefcase text-[2.5rem] text-[#2ecc71] mb-4"></i>
+            <h3 class="text-[18.2px] font-bold">Portfolio Website</h3>
+            <p>Developed a responsive portfolio website using HTML, CSS, and Java to present my technical skills, projects, and contact information. Focused on clean design, smooth navigation, and user-friendly experience.</p>
+        </div>
+        <div class="p-5 rounded-[10px] w-[700px] h-[200px] bg-white/10 border border-white/10 hover:-translate-y-[10px] transition-transform">
+            <i class="fa-solid fa-cart-arrow-down text-[2.5rem] text-[#2ecc71] mb-4"></i>
+            <h3 class="text-[18.2px] font-bold">E-commerce Application</h3>
+            <p>Built an online shopping application with features like product browsing, cart management, and user authentication. Designed to provide a seamless and user-friendly shopping experience.</p>
+        </div>
+    </div>
+</section>
+
+ <footer class="bg-[#050505] py-12 px-[5%] mt-[50px] text-center border-t border-white/10">
+        <p>&copy; 2026Software Developer. All rights reserved.</p>
+        <div class="mt-8 flex justify-center gap-8">
+            <a href="" ><i class="fa-brands fa-github text-white text-[1.5rem] hover:text-[#2ecc71] transition-colors duration-500"></i></a>
+            <a href="" ><i class="fa-brands fa-linkedin text-white text-[1.5rem] hover:text-[#2ecc71] transition-colors duration-500"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>
